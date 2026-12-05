@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasiernew — Aplikasi Kasir Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Kasiernew</h1>
+    <p>Aplikasi kasir sederhana</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Daftar Produk</h2>
+      <div id="product-list" class="product-grid"></div>
+
+      <h3>Tambah Produk</h3>
+      <form id="add-product-form">
+        <input type="text" id="new-name" placeholder="Nama produk" required>
+        <input type="number" id="new-price" placeholder="Harga (Rp)" min="0" required>
+        <button type="submit">Tambah</button>
+      </form>
+    </section>
+
+    <section class="panel cart">
+      <h2>Keranjang</h2>
+      <ul id="cart-list"></ul>
+      <p id="cart-empty">Keranjang masih kosong.</p>
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="total">Rp0</strong>
+      </div>
+
+      <label for="paid">Uang dibayar (Rp)</label>
+      <input type="number" id="paid" min="0" placeholder="0">
+      <div class="total-row">
+        <span>Kembalian</span>
+        <strong id="change">Rp0</strong>
+      </div>
+
+      <div class="actions">
+        <button id="pay-btn" type="button">Bayar</button>
+        <button id="clear-btn" type="button" class="secondary">Kosongkan</button>
+      </div>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
